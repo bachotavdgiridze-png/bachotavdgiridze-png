@@ -6,4 +6,10 @@
 - **Languages:** HTML, CSS, JavaScript
 - **Tools:** Git, Github, VS Code
 
-  ## პროექტები
+  ## 🚀 პროექტები
+- **[MMA Website](https://github.com/bachotavdgiridze-png)**: ორ გვედიანი MMA-ის ვებგვერდი
+
+## 📫 კონტაქტი
+- **GitHub:** https://github.com/bachotavdgiridze-png
+- **LinkedIn:** https://www.linkedin.com/in/bachoia-simon-16239a398/
+- **Email:** bachotavdgiridze@gmail.com
