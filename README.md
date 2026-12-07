@@ -7,7 +7,7 @@
 - **Tools:** Git, Github, VS Code
 
   ## 🚀 პროექტები
-- **[MMA Website](https://github.com/bachotavdgiridze-png/mma-website)**: ორ გვედიანი MMA-ის ვებგვერდი
+- **[MMA Website](https://github.com/bachotavdgiridze-png/mma-website)**: ორ გვედიანი MMA-ის ვებგვერდი სადაც შეიტყობთ მეტს MMA-ის შესახებ
 
 ## 📫 კონტაქტი
 - **GitHub:** https://github.com/bachotavdgiridze-png
